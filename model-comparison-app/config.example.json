@@ -1,0 +1,4 @@
+{
+  "OPENAI_API_KEY": "paste-your-key-here",
+  "OPENAI_API_BASE": "https://your-endpoint/openai/v1"
+}
